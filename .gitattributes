@@ -1,0 +1,9 @@
+# Normalise all text files to LF in the repository.
+# Developers on Windows will still get CRLF on checkout via core.autocrlf,
+# but the stored line endings are always LF — consistent across all platforms.
+* text=auto eol=lf
+
+# Explicitly binary — never mangle these.
+*.png  binary
+*.svg  binary
+*.ico  binary
